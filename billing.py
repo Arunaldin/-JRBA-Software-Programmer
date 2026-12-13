@@ -31,8 +31,11 @@ def discount_percent(monthly_amount):
     return 0
 
 
-def add_line(description, amount, lines=[]):
-    """Add an invoice line."""
+def add_line(description, amount, lines=None):
+    """Add an invoice line, creating a fresh list when none is supplied."""
+    if lines is None:
+        lines = []
+
     lines.append({"description": description, "amount": amount})
     return lines
 
