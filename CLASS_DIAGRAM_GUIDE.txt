@@ -1,0 +1,7 @@
+Create a class diagram in draw.io with these five classes:
+Parcel (base class): parcel_id, sender, destination, weight_kg, status, history; billable_kg(), charge(), advance(), mark_returned(), to_dict()
+StandardParcel inherits Parcel: service, charge()
+ExpressParcel inherits Parcel: service, charge()
+FragileParcel inherits StandardParcel: service, charge()
+Hub: name, parcel dictionary; add(), find(), parcels_for(), count_by_status(), total_revenue(), __len__(), __iter__()
+Draw inheritance arrows from StandardParcel to Parcel, ExpressParcel to Parcel, and FragileParcel to StandardParcel.

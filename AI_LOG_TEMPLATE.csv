@@ -1,0 +1,7 @@
+S.No,Task,AI tool,Prompt I typed (copy exactly),What the AI gave (1–2 lines),How I checked it,Correct? (Yes / Partly / No)
+1,Task 1,ChatGPT,"Explain binary search on a sorted list step by step and help me understand the edge cases.","Explanation and sample implementation.","Ran the function against present, missing and empty-list cases.",Pending
+2,Task 1,ChatGPT,"Review this merge sort implementation for stability and input mutation. Do not use sorted() or .sort().","Review of stable merge behavior.","Compared output and checked original input remained unchanged.",Pending
+3,Task 2,ChatGPT,"Review my Parcel subclasses against the given service prices and status transition rules.","Class design feedback.","Ran the assessment's charge and status examples.",Pending
+4,Task 3,ChatGPT,"Explain how csv.reader preserves physical line numbering when blank rows occur.","CSV parsing guidance.","Compared rejected line numbers with the assessment's expected list.",Pending
+5,Task 4,ChatGPT,"Explain the mutable default argument issue in add_line and how to fix it.","Suggested None default and fresh list.","Called add_line twice without supplying lines.",Pending
+6,Task 4,ChatGPT,"Why does invoice_total skip the first line when its loop starts at index 1?","Identified off-by-one loop start.","Tested the expected 5,500 subtotal from two invoice lines.",Pending
