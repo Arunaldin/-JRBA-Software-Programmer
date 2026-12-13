@@ -14,19 +14,19 @@ def round_up_kg(weight_kg):
 def chargeable_weight(actual_kg, length_cm, width_cm, height_cm):
     """Return the higher actual or volumetric weight, rounded up."""
     volumetric = length_cm * width_cm * height_cm / VOLUMETRIC_DIVISOR
-    return round_up_kg(min(actual_kg, volumetric))
+    return round_up_kg(max(actual_kg, volumetric))
 
 
 def parse_amount(text):
     """Parse amounts such as 'Rs 1,250' or '980' into an integer."""
-    cleaned = text.replace("Rs", "").strip()
+    cleaned = text.replace("Rs", "").replace(",", "").strip()
     return int(cleaned)
 
 
 def discount_percent(monthly_amount):
     """Return the applicable monthly discount percentage."""
     for minimum, percent in DISCOUNT_SLABS:
-        if monthly_amount > minimum:
+        if monthly_amount >= minimum:
             return percent
     return 0
 
