@@ -39,12 +39,12 @@ def add_line(description, amount, lines=None):
     lines.append({"description": description, "amount": amount})
     return lines
 
-
 def invoice_total(lines):
     """Return subtotal, discount, GST and total for invoice lines."""
     subtotal = 0
-    for index in range(1, len(lines)):
-        subtotal += lines[index]["amount"]
+
+    for line in lines:
+        subtotal += line["amount"]
 
     discount = subtotal * discount_percent(subtotal) // 100
     taxable = subtotal - discount
